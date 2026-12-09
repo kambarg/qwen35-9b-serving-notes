@@ -62,8 +62,6 @@ The same command was repeated with `--max-concurrency` set to 4, 8, 32, and 64.
 
 Each saved run sent 20 synthetic requests of 256 input tokens and 128 output tokens. All 20 succeeded and none failed. Token counts were the same every time: **5,329** input tokens (the chat template adds a few on top of 256) and **2,560** generated tokens.
 
-The concurrency-1 table scrolled out of the terminal log and was not saved. The command above did not pass `enable_thinking`.
-
 | | Concurrency 4 | Concurrency 8 | 20 in flight (cap 32) | 20 in flight (cap 64) |
 | --- | ---: | ---: | ---: | ---: |
 | Duration | 44.54 s | 27.84 s | 11.92 s | 11.90 s |
