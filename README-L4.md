@@ -1,4 +1,4 @@
-# Qwen3.5-9B on an NVIDIA L4
+# Qwen3.5-9B on NVIDIA L4
 
 Short serving check of the official BF16 `Qwen/Qwen3.5-9B` checkpoint on a sigle NVIDIA L4.
 
