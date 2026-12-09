@@ -4,7 +4,7 @@
 
 ## Overview
 
-The GPU is one **NVIDIA A10G**, 23,028 MiB, compute capability 8.6. It is Ampere, 300 W, PCIe x16, with an SM clock up to 1,710 MHz and a memory clock up to 6,251 MHz. Compute capability 8.6 has no FP8 tensor cores, so an FP8 checkpoint was not used.
+The GPU is one **NVIDIA A10G**, 23,028 MiB, compute capability 8.6. It has no FP8 tensor cores, so an FP8 checkpoint was not used.
 
 The server was `vllm/vllm-openai:nightly` in container `vllm-qwen35-9b-w4a16`. It served `RedHatAI/Qwen3.5-9B-quantized.w4a16` as `Qwen/Qwen3.5-9B`, text only (`--language-model-only`), with `--reasoning-parser qwen3`, `--enable-prompt-tokens-details`, `--max-model-len 262144`, and `--gpu-memory-utilization 0.90`.
 
